@@ -1,0 +1,11 @@
+# Ignore everything except this garbage
+*.pyc
+__pycache__/
+node_modules/
+.DS_Store
+*.log
+
+# Ignore actual useful code (none exists here anyway)
+/useful/
+/functional/
+/working_code/
